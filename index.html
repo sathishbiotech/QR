@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch & Win!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1 class="glow-text">Scratch & Win</h1>
+            <p>Scratch the card below to reveal your lucky offer!</p>
+        </div>
+        
+        <div class="card-wrapper">
+            <div class="scratch-container">
+                <div class="offer-content" id="offerContent">
+                    <div class="trophy-icon">🏆</div>
+                    <h2>Congratulations!</h2>
+                    <div class="prize">
+                        <span class="prize-text">You Won</span>
+                        <div class="offer-value">
+                            <span class="currency">₹</span><span id="offerPercentage"></span>
+                        </div>
+                        <span class="prize-text">CASHBACK</span>
+                    </div>
+                </div>
+                <canvas id="scratchCanvas"></canvas>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- Confetti fall library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
